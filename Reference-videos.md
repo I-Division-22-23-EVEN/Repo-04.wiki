@@ -18,3 +18,5 @@ You need:
 - Ice-cream stick
 - BBQ bamboo stick
 - Cardboard
+|1.   | https://youtu.be/bBb0YHlF7Fc| this is chocolate dispensing vending machine.it is made up of cardboard
+|2.  | https://youtu.be/Le2Rdf_bkOE|this is a chocolate and earaser vending machine . It is made using a cardboard.
