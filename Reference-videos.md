@@ -26,5 +26,3 @@ You need:
 
 
 
-|7     | Chinmay Kamadolli |https://youtu.be/Y5bs2gIgreg |In this video there is a vending machine related to dispensing multiple candies. It is made up of a cardboard and no use of any dc motor is done.|
-|8     | Chinmay Kamadolli |https://youtu.be/SOTp5tsGfmU | In this video there is a cold drink vending machine. It is made up of a simple cardboard, this vending machine works with big coins.|
