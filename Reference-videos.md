@@ -8,6 +8,8 @@
 | 6.   |Prithvi Ganiger | https://youtu.be/lxbpT10cqws | In this video there is a vending machine which dispenses candies as the product |  
 | 7.   |Aditya Nimbalkar |https://youtu.be/BGnN45qjd3g  | In this video there is a vending machine which dispenses chocolates as the product |
 | 8.   |Aditya Nimbalkar |https://youtu.be/aomavIH9Y64  | In this video there is a vending machime which dispenses gumball candy as the product |
+|9     | Chinmay Kamadolli |https://youtu.be/Y5bs2gIgreg |In this video there is a vending machine related to dispensing multiple candies. It is made up of a cardboard and no use of any dc motor is done.| 
+|10     | Chinmay Kamadolli |https://youtu.be/SOTp5tsGfmU | In this video there is a cold drink vending machine. It is made up of a simple cardboard, this vending machine works with big coins.|
 [ / @minigear168 ](https://www.youtube.com/channel/UCNZMEiM-ZMYmEk2CG3mr1_Q) 
 
 You need:
