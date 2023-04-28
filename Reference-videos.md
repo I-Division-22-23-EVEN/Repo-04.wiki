@@ -6,7 +6,8 @@
 |4    | Manasi Patil   |https://youtube.com/shorts/QodrcyJQ-f0?feature=share|In this video there is a oreo (cookies vending machine)which is made with a cardboard of 10 cm. It is a simple dispensing machine where no use of any machines or coils is made.
 |5    | Manasi Patil  |https://youtu.be/6G6WTdiYjjE   |How to make pencil vending machine from cardboard. I just want to share this idea to everyone. I hope you like this pencil vending machine. Thank you for watching!! Please subscribe to get more interesting videos: 
 | 6.   |Prithvi Ganiger | https://youtu.be/lxbpT10cqws | In this video there is a vending machine which dispenses candies as the product |  
-
+| 7.   |Aditya Nimbalkar |https://youtu.be/BGnN45qjd3g  | In this video there is a vending machine which dispenses chocolates as the product |
+| 8.   |Aditya Nimbalkar |https://youtu.be/aomavIH9Y64  | In this video there is a vending machime which dispenses gumball candy as the product |
 [ / @minigear168 ](https://www.youtube.com/channel/UCNZMEiM-ZMYmEk2CG3mr1_Q) 
 
 You need:
