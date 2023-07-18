@@ -1,12 +1,12 @@
 Embodied energy is the sum of all energies required to produce goods or services. The concept is usually helpful in determining the efficiency of energy production or energy saving devices. It also helps us to map the green house emissions and check whether the product is contributing to global warming or not.
 ## FORMULAE USED
-Volume of cuboid=length*breadth*height
+Volume of cuboid=length * breadth * height
 
-Volume of cylinder=pi*pow(r,2)*h
+Volume of cylinder=pi*pow(r,2)*l
 
-Volume of trinagle=1/2*base*height
+Volume of triangle=1/2 * base * height
 
-Total voulume=volume of individual*quantity
+Total volume=volume of individual*quantity
 
 Density=mass/volume
 
@@ -21,12 +21,24 @@ SI unit of mass is kg
 SI unit for unit embodied and total embodied energy is MJ/kg usually
 
 ## Densities in kg/m^3
-Plywood:
+Plywood:400-700
 Acrylic sheet: 1200
 Aluminium: 2710
 Steel: 7750-8050
 
 ## Calculation table
-|Consumables|Specifications as per BOM|Total|
-|-----------|length|width|thickness|volume|mass|quantity|
-
+|Consumables|length|breadth|height|thickness|radius|volume|quantity|Total|
+|-----------|------|-------|------|---------|------|------|--------|-----|
+|plywood 1  | 0.2|0.165|-|0.01|-|0.00033|1|0.00033|
+|plywood 2 (rectangular part)|0.2|0.15|-|0.01|-|0.00030|2|0.00060|
+|plywood 2 (triangular part)|-|0.2|0.025|0.01|-|0.00250|2|0.00500|
+|nuts|0.02|-|-|-|0.005||4|0.00031|
+|    |0.025|-|-|-|0.004||8|0.00001|
+|    |0.03|-|-|-|0.002||2||
+|L clamps|0.02|0.015|-|0.002|-||4||
+|Shaft|0.2|-|-|-|0.006||3|
+|     |0.2|-|-|-|0.008||2|
+|Acrylic sheet(backend)|0.175|0.11|-|0.006|-|0.00012|1|0.00012|
+|(frontend)|0.15|0.1|-|0.005|-|0.00008|1|0.00008|
+|(top)|0.25|0.1|-|0.005|-||1|0.00008|
+|(pulley)|||||||1||
