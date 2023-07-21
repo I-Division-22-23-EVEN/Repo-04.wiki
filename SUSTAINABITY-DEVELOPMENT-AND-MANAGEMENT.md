@@ -1,3 +1,4 @@
+## EMBODIED ENERGY CALCULATION
 Embodied energy is the sum of all energies required to produce goods or services. The concept is usually helpful in determining the efficiency of energy production or energy saving devices. It also helps us to map the green house emissions and check whether the product is contributing to global warming or not.
 ## FORMULAE USED
 Volume of cuboid=length * breadth * height
