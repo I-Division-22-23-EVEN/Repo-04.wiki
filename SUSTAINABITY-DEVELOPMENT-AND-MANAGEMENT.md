@@ -11,9 +11,9 @@ Total volume=volume of individual*quantity
 
 Density=mass/volume
 
-Total mass=mass of individual item* quantity 
+Total weight=weight of individual item* quantity 
 
-Net embodied energy=unit embodied energy*total mass
+Total embodied energy=unit embodied energy*total weight
 
 ## NOTE
 calculations are done in SI unit only
@@ -21,13 +21,13 @@ SI unit of density is kg/m^3
 SI unit of mass is kg
 SI unit for unit embodied and total embodied energy is MJ/kg usually
 
-## Densities in kg/m^3
+## DENSITIES IN kg/m^3
 Plywood:400
 Acrylic sheet: 1200
 Aluminium: 2710
 Steel: 7750
 
-## Calculation table
+## CALCULATION TABLE
 |SL NO|Consumables|length (in m)|breadth(in m)|height(in m)|thickness(in m)|radius(in m)|volume(in m)|quantity|Total volume|Total weight|Unit embodied energy|Total embodied energy|
 |-----|-----------|-------------|-------------|------------|---------------|------------|------------|--------|------------|--|---|---|
 |1|a)plywood 1  | 0.2|0.165|-|0.01|-|0.00033|1|0.00033|0.132|42.9|0.6468|
